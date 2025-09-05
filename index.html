@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="My website.css">
+  <link rel="stylesheet" href="My Website.js">
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header>
+    <h1 class="logo">My Portfolio</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="menu-toggle"><i class="fas fa-bars"></i></span>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <h2>Hello, I’m <span class="highlight">JB</span></h2>
+      <p>Aspiring developer | Creative mind | Coffee-powered human ☕</p>
+      <a href="#projects" class="btn">See My Work</a>
+      <a href="#contact" class="btn btn-alt">Contact Me</a>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- About Section -->
+    <section id="about" class="card">
+      <img src="https://i.pinimg.com/736x/e8/ab/89/e8ab89cdc471ceb1531ce04ee9b20d54.jpg" alt="Profile Picture" class="profile-pic">
+      <h2>About Me</h2>
+      <p>I’m JB, a tech enthusiast with a love for coding, design, and building cool projects. Always learning, always creating.</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="grid-item">
+            <img src="https://i.pinimg.com/1200x/5c/b6/b2/5cb6b20df729ba1bb59d67478891d85e.jpg" alt="JB MOBILE">
+            <h2>
+             NIGHT VORTEX   
+            </h2>
+            <p>
+                The Night Vortex is a predator on wheels stealth shrouded, angular, and almost sentient in its responsiveness. Its jet-black chassis drinks light, while adaptive armor panels shift to deflect attacks at high speeds. Powered by a hybrid fusion engine, it can go from zero to absurd velocity in the blink of an eye. Inside, holographic controls and AI-assisted navigation turn every chase or escape into a symphony of precision. This isn’t just a car it’s a shadow that hunts, a storm that strikes, a legend in motion.
+            </p>
+        </div>
+        <div class="grid-item">
+            <img src="https://i.pinimg.com/1200x/c8/8c/4a/c88c4a37fce58e80302ceb2a5c135b5b.jpg" alt="Project 2">
+            <h2>
+                C-137
+            </h2>
+            <P>
+               A rogue Autobot forged in the fractured dimension of Universe C-137. Unlike standard Cybertronians, this mech runs on unstable portal energy, giving it unpredictable power surges and reality-bending tech. Half rebel scientist, half war machine, C-137 Autobot drifts between worlds with one mission: dismantle tyrants, break timelines, and never follow the Prime Directive. 
+            </P>
+        </div>
+        <div class="grid-item">
+            <img src="https://i.pinimg.com/736x/8c/8b/95/8c8b95c98de99a4d5c579329b236a657.jpg" alt="Project 3">
+            <h2>
+                ECLIPSE-9
+            </h2>
+            <p>
+                The Eclipse-9 isn’t just a handgun it’s a pocket-sized singularity generator wrapped in steel. Each round is a micro-charged plasma slug that collapses on impact, releasing a burst of blinding light and kinetic shock. Built with adaptive AI targeting, it syncs to the user’s biometrics and predicts recoil before you even pull the trigger. In the right hands, it’s precision. In the wrong hands, it’s apocalypse.
+            </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="card">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="socials">
+        <a href="https://github.com/yourusername"><i class="fab fa-github"></i></a>
+        <a href="https://instagram.com/yourusername"><i class="fab fa-instagram"></i></a>
+        <a href="https://facebook.com/yourusername"><i class="fab fa-facebook"></i></a>
+        <a href="https://tiktok.com/@yourusername"><i class="fab fa-tiktok"></i></a>
+        <a href="https://youtube.com/yourusername"><i class="fab fa-youtube"></i></a>
+        <a href="https://wa.me/yourphonenumber"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://twitter.com/yourusername"><i class="fab fa-twitter"></i></a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+        &copy;2025 All Rightd Reserved. JB
+    </p>
+  </footer>
+
+  <script>
+document.querySelector('.menu-toggle').onclick = function() {
+  document.querySelector('nav').classList.toggle('active');
+};
+</script>
+</body>
+</html>
